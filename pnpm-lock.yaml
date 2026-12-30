@@ -47,11 +47,11 @@ importers:
         specifier: ^15.8.1
         version: 15.8.1
       ramda:
-        specifier: ^0.30.1
-        version: 0.30.1
+        specifier: ^0.33.0
+        version: 0.33.0
       ramda-adjunct:
         specifier: ^5.0.1
-        version: 5.1.0(ramda@0.30.1)
+        version: 5.1.0(ramda@0.33.0)
       react:
         specifier: ^18.3.1
         version: 18.3.1
@@ -4072,8 +4072,8 @@ packages:
     peerDependencies:
       ramda: '>= 0.30.0'
 
-  ramda@0.30.1:
-    resolution: {integrity: sha512-tEF5I22zJnuclswcZMc8bDIrwRHRzf+NqVEmqg50ShAZMP7MWeR/RGDthfM/p+BlqvF2fXAzpn8i+SJcYD3alw==}
+  ramda@0.33.0:
+    resolution: {integrity: sha512-WultcBY4h+p2kYkFL7Ls6aWvJQHbS7jgU7bAqoVZcw0wkt3UaYsnBTJGu4HCAi38h0Qn9g3zP3kor3YnqazanA==}
 
   rc@1.2.8:
     resolution: {integrity: sha512-y3bGgqKj3QBdxLbLkomlohkvsA8gdAiUQlSBJnBhfn+BPxg4bc62d8TcBW15wavDfgexCgccckhcZvywyQYPOw==}
@@ -9324,11 +9324,11 @@ snapshots:
 
   queue-microtask@1.2.3: {}
 
-  ramda-adjunct@5.1.0(ramda@0.30.1):
+  ramda-adjunct@5.1.0(ramda@0.33.0):
     dependencies:
-      ramda: 0.30.1
+      ramda: 0.33.0
 
-  ramda@0.30.1: {}
+  ramda@0.33.0: {}
 
   rc@1.2.8:
     dependencies:
