@@ -9,7 +9,7 @@ import type { Size } from '../types'
 
 // See: https://developer.mozilla.org/en-US/docs/Web/API/ResizeObserverEntry
 const useObserveClientSize = (
-  ref: RefObject<HTMLElement>,
+  ref: RefObject<HTMLElement | null>,
   callback: (size: Size) => void,
   modify = { width: 0, height: 0 }
 ) => {
