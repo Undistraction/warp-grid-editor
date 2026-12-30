@@ -20,6 +20,12 @@ export default defineConfig({
     include: [`**/*.unit.test.{js,ts}`],
     setupFiles: [`./tests/unit/setup.js`],
     environment: `jsdom`,
+    // Node 25+ defines its own localStorage, which stops Vitest exposing jsdom's.
+    poolOptions: {
+      forks: {
+        execArgv: [`--no-experimental-webstorage`],
+      },
+    },
     coverage: {
       provider: `v8`,
       reporter: [`text`],
