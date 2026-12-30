@@ -106,19 +106,20 @@
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
     "react-draggable": "^4.4.6",
-    "react-syntax-highlighter": "^15.5.0",
+    "react-syntax-highlighter": "^16.1.2",
     "react-tooltip": "^5.28.0",
     "react-use-dimensions": "^1.2.1",
     "tailwind-merge": "^2.5.0",
     "use-debounce": "^10.0.1",
     "uuid": "^11.0.0",
-    "warp-grid": "4.0.2",
+    "warp-grid": "5.0.1",
     "zustand": "^5.0.0"
   },
   "pnpm": {
     "overrides": {
       "cross-spawn": "^7.0.5",
-      "micromatch": "^4.0.8"
+      "micromatch": "^4.0.8",
+      "@tailwindcss/typography>postcss-selector-parser": "^6.1.6"
     }
   }
 }

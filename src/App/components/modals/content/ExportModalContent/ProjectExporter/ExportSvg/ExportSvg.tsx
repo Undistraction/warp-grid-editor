@@ -1,5 +1,5 @@
 import { mapObjIndexed } from 'ramda'
-import warpGrid from 'warp-grid'
+import { warpGrid } from 'warp-grid'
 
 import type { Project } from '../../../../../../../types'
 import { getBounds } from '../../../../../../../utils/bezier'

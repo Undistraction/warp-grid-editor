@@ -14,7 +14,7 @@ interface ExportCodeProps {
 // Const
 // -----------------------------------------------------------------------------
 
-const IMPORT = `import warpGrid from 'warp-grid'`
+const IMPORT = `import { warpGrid } from 'warp-grid'`
 
 // -----------------------------------------------------------------------------
 // Utils

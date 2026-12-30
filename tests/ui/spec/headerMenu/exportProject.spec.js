@@ -17,7 +17,7 @@ test.describe(`'Export' button`, () => {
     page,
     homePage,
   }) => {
-    const EXPECTED = `import warpGrid from 'warp-grid'
+    const EXPECTED = `import { warpGrid } from 'warp-grid'
 
 const grid = warpGrid({
   "top": {
