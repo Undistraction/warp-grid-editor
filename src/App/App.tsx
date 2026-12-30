@@ -3,7 +3,7 @@ import { isNotNil } from 'ramda-adjunct'
 import { useEffect, useLayoutEffect, useState } from 'react'
 import { Tooltip } from 'react-tooltip'
 import { useDebounce } from 'use-debounce'
-import warpGrid from 'warp-grid'
+import { warpGrid } from 'warp-grid'
 
 import useModal from '../hooks/useModal'
 import useAppStore from '../state/useAppStore'

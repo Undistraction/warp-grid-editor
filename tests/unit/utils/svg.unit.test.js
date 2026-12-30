@@ -1,4 +1,4 @@
-import warpGrid from 'warp-grid'
+import { warpGrid } from 'warp-grid'
 
 import { getSvgForGrid } from '../../../src/utils/svg'
 
