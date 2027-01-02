@@ -38,7 +38,7 @@ export default function ControlGroup({
       data-tooltip-content={tooltipText}
       data-tooltip-delay-show={500}
       htmlFor={htmlFor}
-      className={`flex flex-row items-center justify-between space-x-1 ${labelClassName}`}
+      className={`flex flex-row items-center justify-between gap-1 ${labelClassName}`}
     >
       <div className="text-sm">{label}</div>
     </label>
@@ -50,8 +50,8 @@ export default function ControlGroup({
 
   const className =
     direction === `vertical`
-      ? `flex flex-col items-stretch space-y-1`
-      : `flex flex-row items-center space-x-2 ${isEven && `[&>*]:basis-1/2`}`
+      ? `flex flex-col items-stretch gap-1`
+      : `flex flex-row items-center gap-2 ${isEven && `[&>*]:basis-1/2`}`
 
   return (
     <div

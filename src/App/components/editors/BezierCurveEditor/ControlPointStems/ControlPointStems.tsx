@@ -38,7 +38,7 @@ export default function ControlPointStems({
   return (
     <div className={`pointer-events-none absolute inset-0`}>
       <svg
-        className={`relative left-[6px] top-[6px] outline outline-2 outline-gray-200`}
+        className={`relative top-[6px] left-[6px] outline-2 outline-gray-200`}
         xmlns="http://www.w3.org/2000/svg"
         overflow="visible"
         viewBox={`0 0 ${width} ${height}`}

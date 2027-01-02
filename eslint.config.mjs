@@ -19,7 +19,10 @@ export default tseslint.config(
   tseslint.configs.stylistic,
   reactPlugin.configs.flat.recommended,
   reactPlugin.configs.flat[`jsx-runtime`],
-  ...tailwindPlugin.configs[`flat/recommended`],
+  {
+    plugins: { tailwindcss: tailwindPlugin },
+    rules: tailwindPlugin.configs.recommended.rules,
+  },
   eslintPluginPrettierRecommended,
   // Global ignores
   {
@@ -30,6 +33,11 @@ export default tseslint.config(
     files: [`**/*.{ts,tsx,mjs,cjs,js}`],
     linterOptions: {
       reportUnusedDisableDirectives: `error`,
+    },
+    settings: {
+      tailwindcss: {
+        cssConfigPath: `./styles.css`,
+      },
     },
     languageOptions: {
       parserOptions: {

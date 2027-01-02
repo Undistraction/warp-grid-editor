@@ -18,7 +18,7 @@ interface VisibilityEditorProps {
 export default function VisibilityEditor({ project }: VisibilityEditorProps) {
   const setProjectConfigValue = useAppStore.use.setProjectConfigValue()
   return (
-    <div className="flex flex-col space-y-3">
+    <div className="flex flex-col gap-3">
       <ControlGroup
         label="Show Bounds"
         tooltipText="Display the outline of the grid"

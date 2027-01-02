@@ -37,7 +37,7 @@ export default function Sidebar({ project, grid }: SidebarProps) {
 
   return (
     <div
-      className={`flex flex-col space-y-3 divide-y-2 bg-white pr-5`}
+      className={`flex flex-col gap-3 bg-white pr-5 [&>*+*]:border-t-2 [&>*+*]:border-gray-200`}
       data-tid="sidebar"
     >
       <SidebarHeader />

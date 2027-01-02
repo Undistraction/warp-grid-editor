@@ -36,11 +36,11 @@ export default function Button({
   tooltipText = undefined,
 }: ButtonProps) {
   const classNamesUnmerged = cls(
-    `rounded-md px-2 py-1 border flex flex-row space-x-2 items-center flex justify-center`,
+    `rounded-md px-2 py-1 border flex flex-row gap-2 items-center flex justify-center`,
     {
       'bg-white text-gray-400 border-gray-400': isDisabled,
       'bg-white text-black border-black ': !isDisabled && !isSelected,
-      'bg-gray-100 text-black': isSelected && !isDisabled,
+      'bg-gray-100 text-black border-gray-200': isSelected && !isDisabled,
     }
   )
   const classNamesMerged = twMerge(className, classNamesUnmerged)

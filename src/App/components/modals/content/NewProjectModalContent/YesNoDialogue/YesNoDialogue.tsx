@@ -16,7 +16,7 @@ interface YesNoDialogueProps {
 export default function YesNoDialogue({ onNo, onYes }: YesNoDialogueProps) {
   return (
     <div
-      className="flex flex-col space-y-4"
+      className="flex flex-col gap-4"
       data-tid="yes-no-dialogue"
     >
       <p>Do you want to save the changes to your current project?</p>

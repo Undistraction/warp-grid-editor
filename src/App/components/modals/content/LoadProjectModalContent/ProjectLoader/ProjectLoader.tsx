@@ -53,7 +53,7 @@ export default function ProjectLoader({ onLoad }: ProjectLoaderProps) {
   ]
 
   return (
-    <div className="flex flex-row items-stretch space-x-1">
+    <div className="flex flex-row items-stretch gap-1">
       <select
         name="projects"
         data-tid="project-loader-select"

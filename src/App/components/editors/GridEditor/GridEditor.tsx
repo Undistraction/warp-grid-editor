@@ -68,7 +68,7 @@ export default function GridEditor({
   const [gutterHorizontal, gutterVertical] = gutter
 
   return (
-    <div className="flex flex-col space-y-3">
+    <div className="flex flex-col gap-3">
       <ControlGroup
         label="Advanced"
         labelIsAfter
@@ -111,7 +111,7 @@ export default function GridEditor({
         />
       </ControlGroup>
       {project.config.grid.shouldUseComplexColumnsRows && (
-        <div className="flex flex-col items-stretch space-y-2">
+        <div className="flex flex-col items-stretch gap-2">
           <ControlGroup
             label="Columns"
             direction="vertical"
@@ -148,7 +148,7 @@ export default function GridEditor({
       )}
 
       {!project.config.grid.shouldUseComplexColumnsRows && (
-        <div className="flex space-x-3 [&>*]:basis-1/2">
+        <div className="flex gap-3 *:basis-1/2">
           <ControlGroup
             direction="vertical"
             label="Columns"
@@ -179,7 +179,7 @@ export default function GridEditor({
           </ControlGroup>
         </div>
       )}
-      <div className="flex space-x-3 [&>*]:basis-1/2">
+      <div className="flex gap-3 *:basis-1/2">
         <ControlGroup
           label="Gutter horizontal"
           direction="vertical"
@@ -211,9 +211,9 @@ export default function GridEditor({
           />
         </ControlGroup>
       </div>
-      <div className="flex flex-col space-y-1">
+      <div className="flex flex-col gap-1">
         <h4 className="text-base font-bold">Distribution</h4>
-        <div className="flex space-x-3 [&>*]:basis-1/2">
+        <div className="flex gap-3 *:basis-1/2">
           <EasingEditor
             title="Horizontal"
             testId="grid-easing-horizontal-group"

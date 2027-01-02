@@ -1,7 +1,7 @@
 /// <reference types="vitest" />
 
+import tailwindcss from '@tailwindcss/vite'
 import react from '@vitejs/plugin-react'
-import tailwindcss from 'tailwindcss'
 import { defineConfig } from 'vite'
 
 // -----------------------------------------------------------------------------
@@ -9,12 +9,7 @@ import { defineConfig } from 'vite'
 // -----------------------------------------------------------------------------
 
 export default defineConfig({
-  plugins: [react()],
-  css: {
-    postcss: {
-      plugins: [tailwindcss()],
-    },
-  },
+  plugins: [react(), tailwindcss()],
   test: {
     globals: true,
     include: [`**/*.unit.test.{js,ts}`],

@@ -14,7 +14,7 @@ export default function LoadProjectModalContent() {
       className="p-5"
       data-tid="welcome-modal-content"
     >
-      <div className="flex flex-row justify-between space-x-5">
+      <div className="flex flex-row justify-between gap-5">
         <div className="prose">
           <h2 className="text-lg font-bold">Welcome</h2>
           <p>
@@ -39,9 +39,9 @@ export default function LoadProjectModalContent() {
             which models a coons-patch and is at the heart of warp-grid.
           </p>
         </div>
-        <div className="lg:max-w-[350px] xl:max-w-[400px]">
+        <div className="lg:max-w-[350px] xl:max-w-100">
           <img
-            className="hidden aspect-[1650/1416] lg:block"
+            className="hidden aspect-1650/1416 lg:block"
             alt="Screenshot of grid"
             src={SCREENSHOT_URL}
           />

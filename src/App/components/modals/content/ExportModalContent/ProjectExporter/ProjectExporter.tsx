@@ -28,7 +28,7 @@ export default function ProjectExporter() {
           testId="export-svg-tab"
         />
       </header>
-      <div className="z-0 border pt-5">
+      <div className="z-0 border border-gray-200 pt-5">
         {selectedIdx === 0 && <ExportCode project={project} />}
         {selectedIdx === 1 && <ExportSVG project={project} />}
       </div>

@@ -16,7 +16,7 @@ export default function HeaderMenu() {
   const { openModal, Modal } = useModal()
 
   return (
-    <div className="flex flex-row items-start space-x-2 sm:space-x-3">
+    <div className="flex flex-row items-start gap-2 sm:gap-3">
       <ButtonLink
         label="New"
         testId="new-project-button"

@@ -65,7 +65,7 @@ function App() {
   return (
     <div className="h-full w-screen">
       <div
-        className={`relative flex h-full w-screen flex-row space-x-5 p-5 ${!sidebarIsHidden && `pr-0`}`}
+        className={`relative flex h-full w-screen flex-row gap-5 p-5 ${!sidebarIsHidden && `pr-0`}`}
       >
         <div className="flex w-full flex-col">
           <Header />
@@ -77,7 +77,7 @@ function App() {
           />
         </div>
         {!sidebarIsHidden && (
-          <div className="absolute inset-0 grow-0 overflow-y-scroll sm:relative sm:inset-auto sm:-my-5 sm:w-[300px] sm:shrink-0 sm:pt-0">
+          <div className="absolute inset-0 ml-5 grow-0 overflow-y-scroll sm:relative sm:inset-auto sm:-my-5 sm:ml-0 sm:w-75 sm:shrink-0 sm:pt-0">
             {canvas && project && grid && (
               <Sidebar
                 project={project}
@@ -90,7 +90,7 @@ function App() {
       {sidebarIsHidden && (
         <ButtonLink
           icon={<ChevronDoubleLeftIcon />}
-          className="absolute right-5 top-6 text-sm"
+          className="absolute top-6 right-5 text-sm"
           testId="sidebar-open-button"
           onClick={() =>
             setAppConfigValue([`ui`, `sidebar`, `isHidden`], false)
@@ -98,7 +98,7 @@ function App() {
         />
       )}
       <Tooltip
-        className="max-w-[300px] bg-black font-sans"
+        className="max-w-75 bg-black font-sans"
         id="default"
       />
       {Modal}

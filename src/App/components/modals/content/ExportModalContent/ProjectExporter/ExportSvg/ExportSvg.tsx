@@ -55,7 +55,7 @@ const getSVG = (project: Project) => {
 export default function ExportSVG({ project }: ExportSVGProps) {
   const codeString = getSVG(project)
   return (
-    <div className="flex flex-col space-y-3">
+    <div className="flex flex-col gap-3">
       <CodeBlock
         codeString={codeString}
         language="xml"
