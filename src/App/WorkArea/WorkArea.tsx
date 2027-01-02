@@ -135,7 +135,7 @@ export default function WorkArea({
           )}
         </div>
       </div>
-      <div className="absolute bottom-2 left-3 font-mono text-xs text-gray-400">
+      <div className="absolute bottom-2 left-3 font-mono text-xs/4 text-gray-400">
         {dimensionsSummary}
       </div>
     </div>

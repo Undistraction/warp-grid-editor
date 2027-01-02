@@ -35,7 +35,7 @@ export default function CodeBlock({
       >
         {codeString}
       </SyntaxHighlighter>
-      <header className="absolute right-3 top-3">
+      <header className="absolute top-3 right-3">
         <Button
           icon={<ClipboardIcon />}
           testId="copy-code-button"

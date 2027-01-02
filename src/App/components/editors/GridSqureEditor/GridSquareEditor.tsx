@@ -50,7 +50,7 @@ export default function GridSquareEditor({
   const setProjectConfigValue = useAppStore.use.setProjectConfigValue()
 
   return (
-    <div className="flex flex-col space-y-3">
+    <div className="flex flex-col gap-3">
       <ControlGroup
         label="Show grid square"
         labelIsAfter
@@ -61,7 +61,7 @@ export default function GridSquareEditor({
           onChange={setProjectConfigValue([`gridSquare`, `shouldShow`])}
         />
       </ControlGroup>
-      <div className="flex space-x-3 [&>*]:basis-1/2">
+      <div className="flex gap-3 *:basis-1/2">
         <ControlGroup
           label="Across"
           direction="vertical"

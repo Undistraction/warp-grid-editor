@@ -36,7 +36,7 @@ export default function EasingEditor({
       testId={testId}
       tooltipText={tooltipText}
     >
-      <div className="flex flex-col space-y-3 [&>*]:basis-1/2">
+      <div className="flex flex-col gap-3 *:basis-1/2">
         <BezierCurveEditor
           onChange={handleChange}
           values={easing}

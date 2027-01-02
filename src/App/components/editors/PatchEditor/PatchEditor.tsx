@@ -31,7 +31,7 @@ export default function PatchEditor({ project }: PatchEditorProps) {
     : null
 
   return (
-    <div className="flex flex-col space-y-3">
+    <div className="flex flex-col gap-3">
       <ControlPointEditor
         zeroControlPoints={zeroControlPointsGlobal}
         linkControlPoints={linkControlPointsGlobal}

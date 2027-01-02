@@ -63,7 +63,7 @@ export default function CornerNode({
           viewBox={`${-SIZE_HALF} ${-SIZE_HALF}  ${SIZE} ${SIZE}`}
           width={`${SIZE}px`}
           height={`${SIZE}px`}
-          className="transition-transform hover:scale-125 group-[.react-draggable-dragging]:scale-125"
+          className="transition-transform group-[.react-draggable-dragging]:scale-125 hover:scale-125"
         >
           <circle
             stroke="black"

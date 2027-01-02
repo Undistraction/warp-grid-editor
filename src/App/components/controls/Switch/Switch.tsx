@@ -35,9 +35,9 @@ export default function Switch({
         readOnly
       />
       <div
-        className={`absolute top-0 h-full w-1/2 border bg-white ${isSelected ? `right-0 border-l-black` : `left-0 border-r-black`} flex flex-col items-center justify-center`}
+        className={`absolute top-0 h-full w-1/2 border border-gray-200 bg-white ${isSelected ? `right-0 border-l-black` : `left-0 border-r-black`} flex flex-col items-center justify-center`}
       >
-        <div className="h-1/3 w-1/4 border border-x-black"></div>
+        <div className="h-1/3 w-1/4 border border-gray-200 border-x-black"></div>
       </div>
     </div>
   )

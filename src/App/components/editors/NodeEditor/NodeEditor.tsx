@@ -45,7 +45,7 @@ export default function NodeEditor({
   const icon = isMinimised ? <ChevronDownIcon /> : <ChevronUpIcon />
 
   return (
-    <div className="flex flex-col space-y-3 p-2">
+    <div className="flex flex-col gap-3 p-2">
       <header
         onClick={() => setIsMinised(!isMinimised)}
         className="flex cursor-pointer flex-row items-center justify-between"
@@ -53,9 +53,7 @@ export default function NodeEditor({
         <h2 className="font-bold">{title}</h2>
         {icon && <div className="size-[16px]">{icon}</div>}
       </header>
-      <div
-        className={`flex flex-col space-y-2 pb-2 ${isMinimised && `hidden`}`}
-      >
+      <div className={`flex flex-col gap-2 pb-2 ${isMinimised && `hidden`}`}>
         <ControlPointEditor
           zeroControlPoints={zeroControlPoints}
           linkControlPoints={linkControlPoints}
@@ -63,22 +61,22 @@ export default function NodeEditor({
           controlNodesAreLinked={controlNodesAreLinked}
           controlNodesAreMirrored={controlNodesAreMirrored}
         />
-        <div className={`flex flex-col space-y-2`}>
-          <div className="flex flex-col space-y-1">
+        <div className={`flex flex-col gap-2`}>
+          <div className="flex flex-col gap-1">
             <h4 className="text-sm">Corner point</h4>
             <PositionInput
               point={cornerPoint.point}
               onChange={updateBoundingCurvesNodePosition(cornerPoint.id)}
             />
           </div>
-          <div className="flex flex-col space-y-1">
+          <div className="flex flex-col gap-1">
             <h4 className="text-sm">Control point 1</h4>
             <PositionInput
               point={controlPoint1.point}
               onChange={updateBoundingCurvesNodePosition(controlPoint1.id)}
             />
           </div>
-          <div className="flex flex-col space-y-1">
+          <div className="flex flex-col gap-1">
             <h4 className="text-sm">Control point 2</h4>
             <PositionInput
               point={controlPoint2.point}

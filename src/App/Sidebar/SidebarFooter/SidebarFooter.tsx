@@ -8,7 +8,7 @@ import packageJson from '../../../../package.json'
 
 export default function SidebarFooter(): ReactNode {
   return (
-    <div className="flex flex-col items-center space-y-1 py-4">
+    <div className="flex flex-col items-center gap-1 py-4">
       <p
         className="text-sm text-gray-500"
         data-tid="sidebar-credit"

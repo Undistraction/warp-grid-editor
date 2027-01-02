@@ -35,7 +35,7 @@ export default function SidebarGroup({
     >
       <header
         onClick={() => onToggleMinimise(!isMinimised)}
-        className={`flex flex-col space-y-1 ${isMinimised ? `pt-2` : `py-2`}`}
+        className={`flex flex-col gap-1 ${isMinimised ? `pt-2` : `py-2`}`}
         data-tid={`sidebar-group-header`}
       >
         <div className="flex cursor-pointer flex-row items-center justify-between">
@@ -44,17 +44,17 @@ export default function SidebarGroup({
         </div>
         {hint && (
           <div
-            className={`${!isMinimised && `hidden`} text-sm italic text-gray-500`}
+            className={`${!isMinimised && `hidden`} text-sm text-gray-500 italic`}
           >
             {hint}
           </div>
         )}
       </header>
       <div
-        className="flex flex-col space-y-3"
+        className="flex flex-col gap-3"
         data-tid="sidebar-group-body"
       >
-        <div className={`flex flex-col space-y-3 ${isMinimised && `hidden`}`}>
+        <div className={`flex flex-col gap-3 ${isMinimised && `hidden`}`}>
           {children}
         </div>
       </div>

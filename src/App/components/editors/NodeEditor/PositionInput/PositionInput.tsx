@@ -21,8 +21,8 @@ export default function PositionInput({ point, onChange }: PositionInputProps) {
   const x = isNumber(point?.x) ? roundToTwoPlaces(point?.x) : 0
   const y = isNumber(point?.y) ? roundToTwoPlaces(point?.y) : 0
   return (
-    <div className="flex max-w-full flex-row space-x-2">
-      <div className="flex max-w-full flex-row space-x-2 [&>*]:basis-1/2">
+    <div className="flex max-w-full flex-row gap-2">
+      <div className="flex max-w-full flex-row gap-2 *:basis-1/2">
         <ControlGroup
           label="X"
           tooltipText="The position along the horizontal axis"

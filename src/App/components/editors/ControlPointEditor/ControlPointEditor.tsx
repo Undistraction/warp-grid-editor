@@ -32,7 +32,7 @@ export default function ControlPointEditor({
   controlNodesAreMirrored,
 }: ControlPointEditorProps) {
   return (
-    <div className="flex flex-row items-start space-x-2">
+    <div className="flex flex-row items-start gap-2">
       <ButtonLink
         icon={<ArrowsPointingInIcon />}
         onClick={zeroControlPoints}

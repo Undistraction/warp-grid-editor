@@ -19,10 +19,10 @@ export default function ProjectSaver({ onSave }: ProjectSaverProps) {
   const project = useAppStore.use.project()
 
   return (
-    <div className="flex flex-row space-x-1">
+    <div className="flex flex-row gap-1">
       <div className="grow">
         <input
-          className="size-full min-w-0 border border-black px-2 py-1"
+          className="size-full min-w-0 border border-black px-2 py-1 placeholder:text-gray-400"
           data-tid="project-saver-name-input"
           type="text"
           onChange={(event) => setName(event.target.value)}

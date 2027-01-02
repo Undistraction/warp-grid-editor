@@ -84,7 +84,7 @@ export default function ConfigEditor({
   setGridDefinitionValue,
 }: ConfigEditorProps) {
   return (
-    <div className="flex flex-col items-stretch space-y-3">
+    <div className="flex flex-col items-stretch gap-3">
       <ControlGroup
         label="Line type"
         labelIsAfter

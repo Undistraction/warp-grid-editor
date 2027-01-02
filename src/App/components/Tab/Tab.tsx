@@ -32,10 +32,10 @@ export default function Tab({
   icon = undefined,
 }: TabProps) {
   const classNamesUnmerged = cls(
-    `rounded-t-xl px-4 py-2 border border-b-transparent text-white flex flex-row space-x-2 items-center bg-white text-black flex justify-center relative -bottom-[1px]`,
+    `rounded-t-xl px-4 py-2 border border-gray-200 text-white flex flex-row gap-2 items-center bg-white text-black flex justify-center relative -bottom-[1px]`,
     {
       'bg-gray-400 text-gray-200': isDisabled,
-      'border-': !isSelected,
+      'border-b-transparent': isSelected,
     }
   )
   const classNamesMerged = twMerge(className, classNamesUnmerged)

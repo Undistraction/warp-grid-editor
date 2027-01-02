@@ -38,7 +38,7 @@ export default function ButtonLink({
 
   return (
     <button
-      className={`flex flex-row items-center justify-center space-x-2 font-bold ${isDisabled ? `text-gray-300` : ``} ${className}`}
+      className={`flex flex-row items-center justify-center gap-2 font-bold ${isDisabled ? `text-gray-300` : ``} ${className}`}
       onClick={() => {
         onClick(!isSelected)
       }}

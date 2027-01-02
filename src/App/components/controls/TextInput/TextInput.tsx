@@ -26,7 +26,7 @@ export default function TextInput({
   const [localValue, setLocalValue] = useState<string | null>(null)
   const resolvedValue = !isNil(localValue) ? localValue : value
   return (
-    <div className="flex cursor-pointer flex-row content-center items-center space-x-1">
+    <div className="flex cursor-pointer flex-row content-center items-center gap-1">
       <input
         className={`min-w-12 grow border border-black px-2 py-1 font-mono ${inputClassName}`}
         type="text"
